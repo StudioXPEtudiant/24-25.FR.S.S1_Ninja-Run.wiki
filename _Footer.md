@@ -1,0 +1,1 @@
+LE LIEN DU ONE PAGER : **[ICI](https://docs.google.com/document/d/1K8VTmLUHkhx98vwF8lA_Dhnha1nRo9lV7qVZ45voMjE/edit?usp=sharing)**
